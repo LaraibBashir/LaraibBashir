@@ -29,4 +29,8 @@ I like software that shows its reasoning. My current focus is moving from rule-b
 
 Final year project: an explainable career-assistance platform (group leader).
 
-<!-- Add before publishing: LinkedIn, contact email, certifications, achievements. -->
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/laraibbashir/)
+
+<!-- Still to add: contact email, certifications, achievements. -->
