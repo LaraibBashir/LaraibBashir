@@ -2,9 +2,6 @@
 
 Software Engineering student at Sir Syed University of Engineering & Technology, Karachi, interested in applied AI, explainable matching systems and mobile development.
 
-<!-- CONFIRM: drafted for you; make sure this is really your focus. -->
-I like software that shows its reasoning. My current focus is moving from rule-based matching, which I have built, towards evaluated machine-learning methods.
-
 ## Selected work
 
 | Project | What it is | Built with |
