@@ -26,8 +26,13 @@ Software Engineering student at Sir Syed University of Engineering & Technology,
 
 Final year project: an explainable career-assistance platform (group leader).
 
+## Certifications
+
+- **Google AI Fundamentals**, Coursera, 2025
+- **Prompt Engineering**, Coursera, 2025
+- **Social Media Management** and **Content Writing**, Digital Skills Center, 2024
+- **Web Designing**, The Learning Zone, 2022
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/laraibbashir/)
-
-<!-- Still to add: contact email, certifications, achievements. -->
