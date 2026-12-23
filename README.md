@@ -11,7 +11,7 @@ Software Engineering student at Sir Syed University of Engineering & Technology,
 | [GlamStation](https://github.com/LaraibBashir/glamstation) | Operating-system scheduling algorithms applied to salon bookings (team project) | Python, PyQt5 |
 | [Task Management Web App](https://github.com/LaraibBashir/task_web_app) | Task tracker with accounts, filtering and CSV export | PHP, MySQL |
 
-**Earlier work:** [FarmSphere](https://github.com/LaraibBashir/farmsphere) (Java, data structures) · [Expense Tracker](https://github.com/LaraibBashir/expense-tracker) (Flutter, in progress) · [Student Records](https://github.com/LaraibBashir/todo-app) (Flutter)
+**Earlier work:** [FarmSphere](https://github.com/LaraibBashir/farmsphere) (Java, data structures) · [Expense Tracker](https://github.com/LaraibBashir/expense-tracker) (Flutter, in progress) · [Student Records](https://github.com/LaraibBashir/todo-app) (Flutter) · [StudyNest](https://github.com/LaraibBashir/studynest) (Flutter, interface prototype) · [Restaurant Billing](https://github.com/LaraibBashir/restaurant-billing-system) (Python, team project)
 
 ## Skills used in these projects
 
